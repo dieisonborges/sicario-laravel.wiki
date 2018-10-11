@@ -8,4 +8,5 @@ Campos:
 
 * id (pk)
 * nome
+* part_number
 * descricao
