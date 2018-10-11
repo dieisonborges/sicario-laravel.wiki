@@ -38,33 +38,7 @@ Caso você tenha interesse em contribuir neste projeto, entre em contato [dieiso
 
 ## Como utilizar
 
-Para utlizar:
-
-- Efetue o gitclone
-
-- Configure o .env
-
-- Rode as Migrations
-Antes de rodar as migrações, comente o bloco do authserviceprovider que busca as permissions
-
-
-```console
-php artisan migrate
-```
-
-- Popule o banco com os Seeders
-
-```console
-php artisan db:seed --class=DatabaseSeeder
-```
-
-- Rode o composer
-
-
-```console
-composer update
-composer dump-autoload
-```
+Leia o README disponível no repositório.
 
 ## Vulnerabilidades de segurança
 
