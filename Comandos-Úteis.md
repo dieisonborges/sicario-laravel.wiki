@@ -1,3 +1,5 @@
-# Criar CRUD Laravel
+# CRUD Clássico Laravel
 
+```console
 php artisan make:model Tabela -a
+```
