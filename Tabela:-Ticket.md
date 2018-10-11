@@ -6,7 +6,8 @@ Tabela: **ticket**
 
 Campos:
 
-id (pk)
-equipamento_id (fk)
-ocorrencia
-data_hora_ocorrencia
+* id (pk)
+* equipamento_id (fk)
+* user_id (fk)
+* ocorrencia
+* data_hora_ocorrencia
