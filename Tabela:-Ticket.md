@@ -1,0 +1,11 @@
+# Tabela: Ticket
+## Tem por função armazenar os tickets (bilhetes) de manutenção. Quando algum equipamento apresentar falha, será computado nesta tabela o registro da ocorrência e criado um acompanhamento da falha.
+
+Tabela: ticket
+
+Campos:
+
+id (pk)
+equipamento_id (fk)
+ocorrencia
+data_hora_ocorrencia
