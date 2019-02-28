@@ -1,4 +1,4 @@
-<p align="center"><img width="500" src="http://sicario.hospedagemdesites.ws/images/sicario-logo-preto-no-branco.jpg"></p>
+<p align="center"><img width="500" src="https://www.pinterest.com/pin/851743348255570798/"></p>
 
 <p align="center">
 <a href="https://travis-ci.org/dieisonborges/sicario"><img src="https://travis-ci.org/dieisonborges/sicario.svg" alt="Build Status"></a>
