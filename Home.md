@@ -2,9 +2,7 @@
 
 <p align="center">
 
-[![Build Status](https://travis-ci.org/dieisonborges/sicario.svg?branch=master)](https://travis-ci.org/dieisonborges/sicario)
-
-<a href="http://escolhaumalicenca.com.br/licencas/mit/"><img src="https://poser.pugx.org/laravel/framework/license.svg" alt="License"></a>
+[![Build Status](https://travis-ci.org/dieisonborges/sicario.svg?branch=master)](https://travis-ci.org/dieisonborges/sicario) <a href="http://escolhaumalicenca.com.br/licencas/mit/"><img src="https://poser.pugx.org/laravel/framework/license.svg" alt="License"></a>
 
 </p>
 
